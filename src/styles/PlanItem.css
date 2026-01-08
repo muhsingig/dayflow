@@ -1,0 +1,64 @@
+.plan-item {
+  background: white;
+  border-radius: 12px;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.2s;
+}
+
+.plan-item:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.plan-content {
+  flex: 1;
+}
+
+.plan-title {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.plan-time {
+  font-size: 14px;
+  color: #999;
+}
+
+.plan-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.edit-btn {
+  background: #f0f0f0;
+  color: #666;
+}
+
+.edit-btn:hover {
+  background: #e0e0e0;
+}
+
+.delete-btn {
+  background: #fee;
+  color: #e74c3c;
+}
+
+.delete-btn:hover {
+  background: #fdd;
+}
+
