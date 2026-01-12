@@ -8,6 +8,7 @@
   align-items: center;
   min-height: 100vh;
   font-size: 18px;
-  color: #666;
+  font-weight: 500;
+  color: #6B7280;
+  font-family: 'Inter', system-ui, sans-serif;
 }
-

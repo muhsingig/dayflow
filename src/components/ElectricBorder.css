@@ -1,0 +1,83 @@
+.electric-border {
+  position: relative;
+  display: inline-block;
+  border-radius: var(--electric-border-radius, 24px);
+}
+
+.eb-canvas-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  border-radius: inherit;
+  overflow: hidden;
+}
+
+.eb-canvas {
+  position: absolute;
+  top: -60px;
+  left: -60px;
+  width: calc(100% + 120px);
+  height: calc(100% + 120px);
+  pointer-events: none;
+}
+
+.eb-layers {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  border-radius: inherit;
+  overflow: hidden;
+}
+
+.eb-glow-1,
+.eb-glow-2,
+.eb-background-glow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  opacity: 0.6;
+  filter: blur(20px);
+  background: var(--electric-border-color);
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.eb-glow-2 {
+  animation-delay: 0.5s;
+  opacity: 0.4;
+  filter: blur(30px);
+}
+
+.eb-background-glow {
+  animation-delay: 1s;
+  opacity: 0.3;
+  filter: blur(40px);
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.05);
+  }
+}
+
+.eb-content {
+  position: relative;
+  z-index: 2;
+  border-radius: inherit;
+}
+
